@@ -3,7 +3,7 @@ package paginator
 import (
 	"testing"
 
-	tea "charm.land/bubbletea/v2"
+	tea "github.com/labyla/bubbletea"
 )
 
 func TestNew(t *testing.T) {

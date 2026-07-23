@@ -6,10 +6,10 @@ import (
 	"testing"
 	"unicode"
 
-	tea "charm.land/bubbletea/v2"
-	"charm.land/lipgloss/v2"
 	"github.com/MakeNowJust/heredoc"
 	"github.com/charmbracelet/x/ansi"
+	tea "github.com/labyla/bubbletea"
+	"github.com/labyla/lipgloss"
 )
 
 func TestVerticalScrolling(t *testing.T) {

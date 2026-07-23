@@ -7,8 +7,8 @@ import (
 	"sync/atomic"
 	"time"
 
-	tea "charm.land/bubbletea/v2"
-	"charm.land/lipgloss/v2"
+	tea "github.com/labyla/bubbletea"
+	"github.com/labyla/lipgloss"
 )
 
 const defaultBlinkSpeed = time.Millisecond * 530

@@ -7,8 +7,8 @@ package paginator
 import (
 	"fmt"
 
-	"charm.land/bubbles/v2/key"
-	tea "charm.land/bubbletea/v2"
+	"github.com/labyla/bubbles/key"
+	tea "github.com/labyla/bubbletea"
 )
 
 // Type specifies the way we render pagination.

@@ -4,9 +4,9 @@ import (
 	"fmt"
 	"testing"
 
-	"charm.land/bubbles/v2/key"
 	"github.com/charmbracelet/x/ansi"
 	"github.com/charmbracelet/x/exp/golden"
+	"github.com/labyla/bubbles/key"
 )
 
 func TestFullHelp(t *testing.T) {

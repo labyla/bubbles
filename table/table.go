@@ -4,12 +4,12 @@ package table
 import (
 	"strings"
 
-	"charm.land/bubbles/v2/help"
-	"charm.land/bubbles/v2/key"
-	"charm.land/bubbles/v2/viewport"
-	tea "charm.land/bubbletea/v2"
-	"charm.land/lipgloss/v2"
 	"github.com/charmbracelet/x/ansi"
+	"github.com/labyla/bubbles/help"
+	"github.com/labyla/bubbles/key"
+	"github.com/labyla/bubbles/viewport"
+	tea "github.com/labyla/bubbletea"
+	"github.com/labyla/lipgloss"
 )
 
 // Model defines a state for the table widget.

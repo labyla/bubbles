@@ -11,16 +11,16 @@ import (
 	"strings"
 	"time"
 
-	tea "charm.land/bubbletea/v2"
-	"charm.land/lipgloss/v2"
 	"github.com/charmbracelet/x/ansi"
+	tea "github.com/labyla/bubbletea"
+	"github.com/labyla/lipgloss"
 	"github.com/sahilm/fuzzy"
 
-	"charm.land/bubbles/v2/help"
-	"charm.land/bubbles/v2/key"
-	"charm.land/bubbles/v2/paginator"
-	"charm.land/bubbles/v2/spinner"
-	"charm.land/bubbles/v2/textinput"
+	"github.com/labyla/bubbles/help"
+	"github.com/labyla/bubbles/key"
+	"github.com/labyla/bubbles/paginator"
+	"github.com/labyla/bubbles/spinner"
+	"github.com/labyla/bubbles/textinput"
 )
 
 func clamp[T cmp.Ordered](v, low, high T) T {

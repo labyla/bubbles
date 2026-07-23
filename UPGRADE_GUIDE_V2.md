@@ -1,13 +1,13 @@
 # Upgrading to Bubbles v2
 
-This guide covers every breaking change when migrating from Bubbles v1 (`github.com/charmbracelet/bubbles`) to Bubbles v2 (`charm.land/bubbles/v2`). It is written for both humans and LLM-assisted migration tools.
+This guide covers every breaking change when migrating from Bubbles v1 (`github.com/charmbracelet/bubbles`) to Bubbles v2 (`github.com/labyla/bubbles`). It is written for both humans and LLM-assisted migration tools.
 
 > **Companion upgrades required.** Bubbles v2 requires Bubble Tea v2 and Lip Gloss v2. Upgrade all three together:
 >
 > ```sh
-> go get charm.land/bubbletea/v2@latest
-> go get charm.land/bubbles/v2@latest
-> go get charm.land/lipgloss/v2@latest
+> go get github.com/labyla/bubbletea@latest
+> go get github.com/labyla/bubbles@latest
+> go get github.com/labyla/lipgloss@latest
 > ```
 
 ---
@@ -37,7 +37,7 @@ This guide covers every breaking change when migrating from Bubbles v1 (`github.
 
 ## 1. Import Paths
 
-Replace all `github.com/charmbracelet/bubbles` imports with `charm.land/bubbles/v2`:
+Replace all `github.com/charmbracelet/bubbles` imports with `github.com/labyla/bubbles`:
 
 ```go
 // Before
@@ -60,19 +60,19 @@ import (
 
 // After
 import (
-    "charm.land/bubbles/v2/cursor"
-    "charm.land/bubbles/v2/help"
-    "charm.land/bubbles/v2/key"
-    "charm.land/bubbles/v2/list"
-    "charm.land/bubbles/v2/paginator"
-    "charm.land/bubbles/v2/progress"
-    "charm.land/bubbles/v2/spinner"
-    "charm.land/bubbles/v2/stopwatch"
-    "charm.land/bubbles/v2/table"
-    "charm.land/bubbles/v2/textarea"
-    "charm.land/bubbles/v2/textinput"
-    "charm.land/bubbles/v2/timer"
-    "charm.land/bubbles/v2/viewport"
+    "github.com/labyla/bubbles/cursor"
+    "github.com/labyla/bubbles/help"
+    "github.com/labyla/bubbles/key"
+    "github.com/labyla/bubbles/list"
+    "github.com/labyla/bubbles/paginator"
+    "github.com/labyla/bubbles/progress"
+    "github.com/labyla/bubbles/spinner"
+    "github.com/labyla/bubbles/stopwatch"
+    "github.com/labyla/bubbles/table"
+    "github.com/labyla/bubbles/textarea"
+    "github.com/labyla/bubbles/textinput"
+    "github.com/labyla/bubbles/timer"
+    "github.com/labyla/bubbles/viewport"
 )
 ```
 
@@ -81,8 +81,8 @@ import (
 **Search-and-replace pattern:**
 
 ```
-github.com/charmbracelet/bubbles/  →  charm.land/bubbles/v2/
-github.com/charmbracelet/bubbles   →  charm.land/bubbles/v2
+github.com/charmbracelet/bubbles/  →  github.com/labyla/bubbles/
+github.com/charmbracelet/bubbles   →  github.com/labyla/bubbles
 ```
 
 ---
@@ -527,7 +527,7 @@ This is required when using [Wish](https://github.com/charmbracelet/wish) to det
 ### Quick: Use `compat` Package
 
 ```go
-import "charm.land/lipgloss/v2/compat"
+import "github.com/labyla/lipgloss/compat"
 
 var isDark = compat.HasDarkBackground()
 

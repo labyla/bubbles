@@ -5,8 +5,8 @@ import (
 	"sync/atomic"
 	"time"
 
-	tea "charm.land/bubbletea/v2"
-	"charm.land/lipgloss/v2"
+	tea "github.com/labyla/bubbletea"
+	"github.com/labyla/lipgloss"
 )
 
 // Internal ID management. Used during animating to ensure that frame messages

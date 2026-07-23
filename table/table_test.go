@@ -5,11 +5,11 @@ import (
 	"strings"
 	"testing"
 
-	"charm.land/bubbles/v2/help"
-	"charm.land/bubbles/v2/viewport"
-	"charm.land/lipgloss/v2"
 	"github.com/charmbracelet/x/ansi"
 	"github.com/charmbracelet/x/exp/golden"
+	"github.com/labyla/bubbles/help"
+	"github.com/labyla/bubbles/viewport"
+	"github.com/labyla/lipgloss"
 )
 
 var testCols = []Column{

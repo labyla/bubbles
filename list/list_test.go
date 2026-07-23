@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	tea "charm.land/bubbletea/v2"
+	tea "github.com/labyla/bubbletea"
 )
 
 type item string

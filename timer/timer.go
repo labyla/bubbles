@@ -5,7 +5,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	tea "charm.land/bubbletea/v2"
+	tea "github.com/labyla/bubbletea"
 )
 
 var lastID int64

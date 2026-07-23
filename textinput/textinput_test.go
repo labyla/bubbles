@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	tea "charm.land/bubbletea/v2"
+	tea "github.com/labyla/bubbletea"
 )
 
 func Test_CurrentSuggestion(t *testing.T) {

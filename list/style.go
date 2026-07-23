@@ -1,8 +1,8 @@
 package list
 
 import (
-	"charm.land/bubbles/v2/textinput"
-	"charm.land/lipgloss/v2"
+	"github.com/labyla/bubbles/textinput"
+	"github.com/labyla/lipgloss"
 )
 
 const (

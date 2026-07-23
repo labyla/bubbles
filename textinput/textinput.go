@@ -8,12 +8,12 @@ import (
 	"strings"
 	"unicode"
 
-	"charm.land/bubbles/v2/cursor"
-	"charm.land/bubbles/v2/internal/runeutil"
-	"charm.land/bubbles/v2/key"
-	tea "charm.land/bubbletea/v2"
-	"charm.land/lipgloss/v2"
 	"github.com/atotto/clipboard"
+	"github.com/labyla/bubbles/cursor"
+	"github.com/labyla/bubbles/internal/runeutil"
+	"github.com/labyla/bubbles/key"
+	tea "github.com/labyla/bubbletea"
+	"github.com/labyla/lipgloss"
 	rw "github.com/mattn/go-runewidth"
 	"github.com/rivo/uniseg"
 )

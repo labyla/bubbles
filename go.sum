@@ -30,8 +30,8 @@ github.com/kylelemons/godebug v1.1.0 h1:RPNrshWIDI6G2gRW9EHilWtl7Z6Sb1BR0xunSBf0
 github.com/kylelemons/godebug v1.1.0/go.mod h1:9/0rRGxNHcop5bhtWyNeEfOS8JIWk580+fNqagV/RAw=
 github.com/labyla/bubbletea v1.0.0 h1:+5Io8PEPJZZqRhv7zg98I4nzAvy0rGPYrpu1L7D9GEQ=
 github.com/labyla/bubbletea v1.0.0/go.mod h1:p0WvmQHAt0I1OJsVdlycbN3LsWB/OJ8bjNPPHHafBDA=
-github.com/labyla/lipgloss v1.0.1 h1:pVCjXMPHcHQcTc+TK1dPQCyBZgZTDDYTNyrjNjIMGQU=
-github.com/labyla/lipgloss v1.0.1/go.mod h1:jcTGxeGAhhm/3k3VZhQ22fkw43c6chtHYAfMTD/Sd3s=
+github.com/labyla/lipgloss v1.0.2 h1:P4gHT3YzBF4vizHGnp2Mdmn4NuTIHjvgkSixSqogQaw=
+github.com/labyla/lipgloss v1.0.2/go.mod h1:tCw6zQyf4TgLy6Jvibjunrt2tIRU9K2PdWAaxhRaHw8=
 github.com/lucasb-eyer/go-colorful v1.4.0 h1:UtrWVfLdarDgc44HcS7pYloGHJUjHV/4FwW4TvVgFr4=
 github.com/lucasb-eyer/go-colorful v1.4.0/go.mod h1:R4dSotOR9KMtayYi1e77YzuveK+i7ruzyGqttikkLy0=
 github.com/mattn/go-runewidth v0.0.24 h1:cpokDiIn0MGnhdHwuWnJBITySJ20QyNGnY2kR/ay2DU=

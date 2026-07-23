@@ -10,7 +10,7 @@ require (
 	github.com/charmbracelet/x/exp/golden v0.0.0-20260720091843-3eef36eaaa28
 	github.com/dustin/go-humanize v1.0.1
 	github.com/labyla/bubbletea v1.0.0
-	github.com/labyla/lipgloss v1.0.1
+	github.com/labyla/lipgloss v1.0.2
 	github.com/mattn/go-runewidth v0.0.24
 	github.com/rivo/uniseg v0.4.7
 	github.com/sahilm/fuzzy v0.1.3
